@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khan's Travel | Trust & Comfort</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="logo">Khan's Travel</div>
+
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#fleet">Fleet</a>
+            <a href="#contact" class="btn-book">Book Now</a>
+
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                <i class="fas fa-sun"></i>
+                <!-- Default to Sun (since it's dark text on light button? Wait, dark mode default = need Sun icon if it represents 'switch to light'? Or Moon? usually Sun for light mode, Moon for dark mode. Let's start with Sun icon meaning "Switch to Light Mode" or just current status. Let's do: Default Dark mode -> Icon is Sun (to switch to light) -->
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Hero Background Image -->
+        <img src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+            alt="Luxury Car" class="hero-bg">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>Khan's Travels</h1>
+            <p>Travel With Trust and Comfort</p>
+            <a href="#contact" class="hero-btn">Call for Booking</a>
+
+            <div class="agency-info">
+                <span><i class="fas fa-phone-alt"></i> +91-9666311162 / 9573911341</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title" data-aos="fade-up">Our Premium Services</h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">Tailored travel solutions for every journey
+        </p>
+
+        <div class="services-grid">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="icon"><i class="fas fa-route"></i></div>
+                <h3>Local & Outstation</h3>
+                <p>Seamless travel experiences for both local city tours and long-distance outstation trips. We ensure
+                    comfort every mile.</p>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="icon"><i class="fas fa-plane-arrival"></i></div>
+                <h3>Airport Pickup & Drops</h3>
+                <p>Punctual and reliable airport transfers. Never miss a flight or wait too long for your ride home.</p>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="icon"><i class="fas fa-briefcase"></i></div>
+                <h3>Corporate Travels</h3>
+                <p>Professional transport solutions for business meetings, corporate events, and employee
+                    transportation.</p>
+            </div>
+
+            <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="icon"><i class="fas fa-church"></i></div>
+                <h3>Wedding Events</h3>
+                <p>Luxury fleet for your special day. We manage logistics for guests and VIPs with elegance.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Info Strip -->
+    <div id="fleet" class="fleet-strip">
+        <div class="fleet-item"><i class="fas fa-car-side"></i> Sedans</div>
+        <div class="fleet-item"><i class="fas fa-shuttle-van"></i> SUVs</div>
+        <div class="fleet-item"><i class="fas fa-bus"></i> Tempo Travellers</div>
+        <div class="fleet-item"><i class="fas fa-check-circle"></i> All Vehicles Available</div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container" data-aos="zoom-in">
+            <div class="contact-grid">
+
+                <div class="contact-info">
+                    <h3>Contact Us 24/7</h3>
+
+                    <div class="info-item">
+                        <i class="fas fa-phone-volume"></i>
+                        <div>
+                            <span>+91-9666311162</span> <br>
+                            <span>+91-9573911341</span>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div></div>
+                    </div>
+
+                    <div class="manager-info">
+                        <p><small>Managed by</small></p>
+                        <h4>Irfan Khan / Rizawan Khan</h4>
+                    </div>
+                </div>
+
+                <!-- Simple Booking Form -->
+                <form class="booking-form"
+                    onsubmit="event.preventDefault(); alert('Thank you! We will call you shortly.');">
+                    <h3>Quick Booking</h3>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="tel" placeholder="Mobile Number" required>
+                    <div style="display: flex; gap: 10px;">
+                        <input type="text" placeholder="From" required>
+                        <input type="text" placeholder="To" required>
+                    </div>
+                    <select>
+                        <option>Select Vehicle Type</option>
+                        <option>Sedan (4 Seater)</option>
+                        <option>SUV (7 Seater)</option>
+                        <option>Tempo Traveller</option>
+                    </select>
+                    <button type="submit">Request Call Back</button>
+                </form>
+            </div>
+        </div>
+        <p style="margin-top: 3rem; color: #6b7280;">&copy; 2025 Khan's Travel. All rights reserved.</p>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Init Animation Library
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', function () {
+            const header = document.querySelector('header');
+            header.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Theme Toggle Logic
+        const themeBtn = document.getElementById('theme-toggle');
+        const themeIcon = themeBtn.querySelector('i');
+        const html = document.documentElement;
+
+        // Check local storage
+        if (localStorage.getItem('theme') === 'light') {
+            html.setAttribute('data-theme', 'light');
+            themeIcon.classList.remove('fa-sun');
+            themeIcon.classList.add('fa-moon');
+        }
+
+        themeBtn.addEventListener('click', () => {
+            const currentTheme = html.getAttribute('data-theme');
+
+            if (currentTheme === 'light') {
+                html.removeAttribute('data-theme');
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                html.setAttribute('data-theme', 'light');
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+                localStorage.setItem('theme', 'light');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-times');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+        });
+
+        // Close menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                hamburger.querySelector('i').classList.remove('fa-times');
+                hamburger.querySelector('i').classList.add('fa-bars');
+            });
+        });
+    </script>
+</body>
+
+</html>
